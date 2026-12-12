@@ -22,6 +22,12 @@ export const projects: Project[] = [
     icon: "/projects/oz.png",
   },
   {
+    title: "Martı: AI Coding Benchmark",
+    year: 2026,
+    description: "The same three.js seagull game built by different AI coding models, to play and compare",
+    url: "https://ozgungenc.com/marti/",
+  },
+  {
     title: "VR Résumé",
     year: 2014,
     description: "My old 3D and React based resume to view in Virtual Reality",

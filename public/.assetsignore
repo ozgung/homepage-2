@@ -1,0 +1,3 @@
+# Files wrangler must not upload with the site. Next.js copies everything in public/ into out/, including the
+# .DS_Store that Finder leaves behind, and a .DS_Store lists the folder's file names.
+.DS_Store
