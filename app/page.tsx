@@ -137,6 +137,14 @@ export default function Page() {
         <div className="space-y-8">
             <div>
               <p className="prose prose-neutral dark:prose-invert text-left mb-4 max-w-none">
+                <b>Son Simit (The Last Simit): the film and how it was made </b> (December 2026, in Turkish)
+              </p>
+              <div className="flex justify-center">
+                <YouTubeComponent videoId="WQbqszcdHXo" />
+              </div>
+            </div>
+            <div>
+              <p className="prose prose-neutral dark:prose-invert text-left mb-4 max-w-none">
                 <b>Nth Industrial Revolution </b> (August 2025)
               </p>
               <div className="flex justify-center">
